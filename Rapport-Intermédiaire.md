@@ -13,6 +13,9 @@ Ce projet consiste à utiliser un Raspberry Pi PICO qui calcule grâce à un pro
 ## Schéma électronique finalisé et définitif de la carte dans Eagle
 ![image](https://user-images.githubusercontent.com/120590260/224825074-f88cc12a-51dd-48b4-ac90-fb06410f4885.png)
 
+Les 4 trous en haut à droite serviront à l'écran LCD 
+Les 3 en bas à gauche seront utilisés par le bandeau led ( VCC , DATA , GRND ) 
+
 ## État d’avancement général
 
 D’un point de vue global, le projet d'électronique digitale est celui qui nous motive le plus parmi tous ceux du second quadrimestre, ce qui explique l’implication de tous les membres du groupe dès la première semaine. 
