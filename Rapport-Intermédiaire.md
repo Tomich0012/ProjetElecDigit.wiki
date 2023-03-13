@@ -30,13 +30,12 @@ Nous avons déjà bien avancé dans la partie du code. Nous avons déjà le calc
 
 ## Détails supplémentaires
 
-Nous n’utilisons pas d’afficheur 7 segments mais des LED adressable (afficheur LCD 1604 rétroéclairé bleu 16x4 caractères (OT2054-C37)). Ce qui nous permet de n’avoir qu’un seul afficheur contrairement aux afficheurs 7 segments où il en aurait fallu 2. Ce changement permet également de ne pas à avoir à utiliser de toggle.
+Nous n’utilisons pas d’afficheur 7 segments mais un module d'affichage LCD 1604 rétroéclairé bleu 16x4 caractères (OT2054-C37). Ce qui nous permet de n’avoir qu’un 'écran' contrairement aux afficheurs 7 segments où il en aurait fallu 2. Ce changement permet également de ne pas à avoir à utiliser de toggle. Nous avons remplacé les 2 leds unique  un bandeau de leds Adressables   
 
 ## Suggestion de pistes à envisagées pour la suite du développement du projet
 
-Sachant que le projet est déjà presque terminé, la suite du projet se termina par le pont diviseur de tension ainsi que la finition du schéma PCB Eagle.
-
+Sachant que le projet est déjà presque terminé, la suite du projet se terminera par la mise en place de l'UI sur Pc et d'un peut de customisation afin de rendre cela plus amusant.
+ 
 ## Problèmes rencontrés
 
 Nous avons eu assez de mal à utiliser et comprendre le logiciel Eagle.
-Étant donné que nous utilisons un afficheur LED, nous devons trouver un moyen de diminuer le 5V en entrée en du 3,3V. Par la suite, on a su résolver le problème en utilisant un pont diviseur de tension.
